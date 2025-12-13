@@ -33,17 +33,14 @@ git clone <REPO_URL>
 ```
 
 ### 2. Install Dependencies
-This project uses a hybrid approach for dependencies: **OpenZeppelin** via NPM and **Forge Std** via Foundry.
+This project uses a hybrid approach for dependencies: **OpenZeppelin** and **Forge Std**.
 
-**Step A: Install NPM packages (OpenZeppelin)**
-```bash
-npm install
-```
-
-**Step B: Install Forge Standard Library**
+**Install Forge Standard Library**
 This command will create the `lib/` directory and download the necessary Foundry components.
 ```bash
 forge install foundry-rs/forge-std --no-commit
+
+forge install OpenZeppelin/openzeppelin-contracts --no-commit
 ```
 
 *Note: Ensure your `remappings.txt` is configured correctly if you encounter import errors (it is pre-configured in this repo).*

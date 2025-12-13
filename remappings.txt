@@ -1,4 +1,4 @@
-@openzeppelin/=node_modules/@openzeppelin/
 @src/=src
 @exploits/=exploits
 forge-std/=lib/forge-std/src/
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts

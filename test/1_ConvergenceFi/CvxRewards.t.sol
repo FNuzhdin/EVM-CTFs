@@ -18,6 +18,7 @@ contract CvxRewardsTest is Test {
         // Distributor contract deployment
         distributor = new CvxRewardDistributor(address(cvgToken));
 
+
         // Setting up minting role.
         cvgToken.setMinter(address(distributor));
 
