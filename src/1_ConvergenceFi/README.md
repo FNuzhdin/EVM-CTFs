@@ -15,7 +15,7 @@ To pass this level, you must finish the transaction with a balance of **more tha
 2.  **Verify**:
     *   Run the test using Foundry:
         ```bash
-        forge test --match-test testExploitLevel
+        forge test --md CvxRewardsTest
         ```
     *   If the test passes, you have successfully reproduced the hack!
 

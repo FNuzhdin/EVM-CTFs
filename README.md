@@ -54,7 +54,10 @@ forge install OpenZeppelin/openzeppelin-contracts --no-commit
 
 ```bash
 # Example command to run a specific test
-forge test --match-test testExploitLevel
+forge test --mt testExploitLevel
+
+# Example command to run a specific contract 
+forge test --mc PrimeLendingTest
 ```
 
 If the test passes, congratulations! You have hacked the contract.

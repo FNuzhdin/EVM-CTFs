@@ -3,7 +3,7 @@ pragma solidity ^0.8.20;
 
 import "forge-std/Test.sol";
 import {CVGToken, CvxRewardDistributor, StakingPositionService} from "@src/1_ConvergenceFi/CvxRewards.sol";
-import {MaliciousStaking} from "@exploits/MaliciousStaking.sol";
+import {MaliciousStaking} from "@exploits/1_ConvergenceFi_Exploit.sol";
 
 contract CvxRewardsTest is Test {
     CVGToken public cvgToken;
