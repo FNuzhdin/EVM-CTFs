@@ -6,7 +6,7 @@ import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
 import "@openzeppelin/contracts/access/Ownable.sol";
 
 //--------------------------------------------------------------------------------
-// Mok token contract
+// Mock token contract
 contract MockToken is ERC20, Ownable {
     constructor(
         string memory name,

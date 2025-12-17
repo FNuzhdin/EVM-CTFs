@@ -6,6 +6,8 @@ import {CVGToken, CvxRewardDistributor, StakingPositionService} from "@src/1_Con
 import {MaliciousStaking} from "@exploits/1_ConvergenceFi_Exploit.sol";
 
 contract CvxRewardsTest is Test {
+    // ATTENTION! 
+    // YOU CAN'T CHANGE states, constructor AND isSolved()
     CVGToken public cvgToken;
     CvxRewardDistributor public distributor;
     StakingPositionService public service1;
@@ -17,7 +19,6 @@ contract CvxRewardsTest is Test {
 
         // Distributor contract deployment
         distributor = new CvxRewardDistributor(address(cvgToken));
-
 
         // Setting up minting role.
         cvgToken.setMinter(address(distributor));
